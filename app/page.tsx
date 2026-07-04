@@ -109,21 +109,54 @@ export default function HomePage() {
                 Foundation will carry forward Mami Dominica Nkie’s legacy of love,
                 faith, service, and compassion.
               </p>
+
+              <div className="mama-africa-callout">
+                <Image
+                  src="/images/mama-africa-tanzania.jpg"
+                  alt="Mami in a 'Mama Africa Tanzania' t-shirt"
+                  width={400}
+                  height={500}
+                  style={{ width: "100%", height: "auto", borderRadius: 8 }}
+                />
+                <div>
+                  <h3 className="mama-title">Mama Africa</h3>
+                  <p>
+                    To her grandchildren and the family, Mami was more than a
+                    name — she was a continent of love. The shirt she wore
+                    in her later years, with the outline of the African
+                    continent at its heart, was a daily reminder of who she
+                    was and where her people came from. The Foundation carries
+                    that symbol forward — care rooted in dignity, family, and
+                    a continent that is finally ready to care for its elders
+                    the way they deserve.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </section>
 
-        {/* MISSION / VISION / VALUES — with the powerful BW portrait */}
+        {/* MISSION / VISION / VALUES — with the powerful BW portrait + the red blouse "today" portrait */}
         <section id="mission" className="mission">
           <div className="mission-grid">
-            <div className="mission-portrait">
+            <div className="mission-portraits">
               <Image
-                src="/images/mami-bw-portrait.jpg"
-                alt="Black and white portrait of Mami Dominica Nkie"
+                src="/images/mami-red-blouse.jpg"
+                alt="Mami in a red blouse, standing in the living room with an African sunset painting behind her"
                 width={600}
                 height={750}
                 style={{ width: "100%", height: "auto" }}
               />
+              <Image
+                src="/images/mami-bw-portrait.jpg"
+                alt="Black and white portrait of Mami"
+                width={600}
+                height={750}
+                style={{ width: "100%", height: "auto" }}
+              />
+              <p className="portrait-caption">
+                Mami in her home — both the woman of today and the soul of yesterday.
+              </p>
             </div>
             <div className="mission-text">
               <h2>Mission, Vision &amp; Values</h2>
@@ -195,6 +228,7 @@ export default function HomePage() {
             and the years of her journey with dementia.
           </p>
           <div className="gallery-grid">
+            <Image src="/images/mama-africa-tanzania.jpg" alt="Mami in a 'Mama Africa Tanzania' t-shirt" width={400} height={500} style={{ width: "100%", height: "auto" }} />
             <Image src="/images/mami-scarf-portrait.jpg" alt="Mami in a cable-knit white scarf" width={400} height={500} style={{ width: "100%", height: "auto" }} />
             <Image src="/images/mami-pink-hoodie.jpg" alt="Mami in a pink hoodie, outdoors" width={400} height={500} style={{ width: "100%", height: "auto" }} />
             <Image src="/images/mami-outdoors.jpg" alt="Mami walking on a residential street" width={400} height={500} style={{ width: "100%", height: "auto" }} />
