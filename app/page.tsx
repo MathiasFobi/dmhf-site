@@ -48,7 +48,7 @@ export default function HomePage() {
               fill
               priority
               sizes="100vw"
-              style={{ objectFit: "cover", objectPosition: "center 30%" }}
+              style={{ objectFit: "cover", objectPosition: "center 20%" }}
             />
             <div className="hero-overlay" />
           </div>
@@ -73,13 +73,13 @@ export default function HomePage() {
           <div className="about-grid">
             <div className="about-image">
               <Image
-                src="/images/mami-vintage.jpg"
-                alt="Vintage photograph of Mami Dominica Nkie as a young woman"
+                src="/images/mami-story.jpg"
+                alt="Mami Dominica Nkie outdoors in a cream knit sweater and light blue top"
                 width={480}
                 height={600}
                 style={{ width: "100%", height: "auto" }}
               />
-              <div className="about-image-caption">Mami as a young woman</div>
+              <div className="about-image-caption">Mami, in the years we cherish most</div>
             </div>
             <div className="about-text">
               <h2>Our Story</h2>
@@ -230,9 +230,7 @@ export default function HomePage() {
           <div className="gallery-grid">
             <Image src="/images/mama-africa-tanzania.jpg" alt="Mami in a 'Mama Africa Tanzania' t-shirt" width={400} height={500} style={{ width: "100%", height: "auto" }} />
             <Image src="/images/mami-scarf-portrait.jpg" alt="Mami in a cable-knit white scarf" width={400} height={500} style={{ width: "100%", height: "auto" }} />
-            <Image src="/images/mami-pink-hoodie.jpg" alt="Mami in a pink hoodie, outdoors" width={400} height={500} style={{ width: "100%", height: "auto" }} />
             <Image src="/images/mami-outdoors.jpg" alt="Mami walking on a residential street" width={400} height={500} style={{ width: "100%", height: "auto" }} />
-            <Image src="/images/mami-yellow-tee.jpg" alt="Mami in a yellow t-shirt at sunset" width={400} height={500} style={{ width: "100%", height: "auto" }} />
             <Image src="/images/mami-burgundy-sweater.jpg" alt="Mami in a burgundy turtleneck" width={400} height={500} style={{ width: "100%", height: "auto" }} />
             <Image src="/images/mami-with-son-suit.jpg" alt="Mami with her son, both smiling" width={400} height={500} style={{ width: "100%", height: "auto" }} />
           </div>
