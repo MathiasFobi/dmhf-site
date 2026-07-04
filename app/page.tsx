@@ -147,15 +147,8 @@ export default function HomePage() {
                 height={750}
                 style={{ width: "100%", height: "auto" }}
               />
-              <Image
-                src="/images/mami-bw-portrait.jpg"
-                alt="Black and white portrait of Mami"
-                width={600}
-                height={750}
-                style={{ width: "100%", height: "auto" }}
-              />
               <p className="portrait-caption">
-                Mami in her home — both the woman of today and the soul of yesterday.
+                Mami in her home — the woman of today, the soul of yesterday.
               </p>
             </div>
             <div className="mission-text">
