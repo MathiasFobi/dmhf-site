@@ -1,0 +1,304 @@
+import Image from "next/image";
+import Link from "next/link";
+
+const OBJECTIVES = [
+  "Increase public awareness of dementia and mental health conditions through community education, advocacy, faith-based outreach, and public discussions that reduce stigma and misinformation.",
+  "Promote dignity and humane treatment of people living with dementia by educating families, health professionals, caregivers, and communities about the needs, behaviors, and rights of affected individuals.",
+  "Provide practical caregiver education and support including guidance on communication, nutrition, safety, medication support, daily routines, behavioral changes, caregiver stress, and end-of-life care.",
+  "Create caregiver support networks where family members and caregivers can share experiences, receive encouragement, access counseling resources, and learn from trained professionals and one another.",
+  "Support the development of adult day-care services for patients with dementia and other mental health needs, providing safe daytime supervision, social interaction, activities, meals, and respite for families.",
+  "Advance geriatric care services for older adults who require companionship, monitoring, rehabilitation support, social engagement, and assistance with daily living.",
+  "Partner with hospitals, community organizations, churches, health professionals, and government agencies to improve access to education, screening, referral pathways, and compassionate care.",
+  "Advocate for policies and services that protect vulnerable adults and promote mental health, aging, caregiver support, and community-based care.",
+];
+
+const VALUES = [
+  { name: "Compassion", body: "Every patient deserves kindness, patience, and understanding." },
+  { name: "Dignity", body: "Dementia does not diminish a person’s worth, humanity, or right to respect." },
+  { name: "Family", body: "Families and caregivers are essential partners in care and must be supported." },
+  { name: "Faith & Hope", body: "We believe in serving with humility, love, and hope, especially during difficult seasons." },
+  { name: "Education", body: "Knowledge reduces fear, stigma, and harmful practices." },
+  { name: "Community", body: "Better care requires communities that are informed, engaged, and willing to protect their most vulnerable members." },
+];
+
+export default function HomePage() {
+  return (
+    <>
+      <header className="site-header">
+        <Link href="/" className="brand">
+          <span className="crest">✦</span>
+          <span className="org">Dominica Mental Health Foundation</span>
+        </Link>
+        <nav>
+          <Link href="#about">About</Link>
+          <Link href="#mission">Mission</Link>
+          <Link href="#objectives">Objectives</Link>
+          <Link href="#involved">Get Involved</Link>
+          <Link href="#contact">Contact</Link>
+        </nav>
+      </header>
+
+      <main>
+        {/* HERO */}
+        <section className="hero">
+          <div className="hero-image-wrap">
+            <Image
+              src="/images/hero-mami.jpg"
+              alt="Mami Dominica Nkie seated on a couch"
+              fill
+              priority
+              sizes="100vw"
+              style={{ objectFit: "cover", objectPosition: "center 30%" }}
+            />
+            <div className="hero-overlay" />
+          </div>
+          <div className="hero-text">
+            <div className="eyebrow">A 501(c)(3) Not-for-Profit</div>
+            <h1>Compassionate care for those living with dementia.</h1>
+            <p className="honor">In Honor of Mami Dominica Nkie</p>
+            <p className="lede">
+              We advance awareness, dignity, and care for people living with dementia
+              and other mental health conditions, while supporting caregivers,
+              families, and older adults in Cameroon and underserved communities.
+            </p>
+            <div className="cta-row">
+              <Link href="#involved" className="btn primary">Get Involved</Link>
+              <Link href="#about" className="btn ghost">Our Story</Link>
+            </div>
+          </div>
+        </section>
+
+        {/* ABOUT / MAMI'S STORY */}
+        <section id="about" className="about">
+          <div className="about-grid">
+            <div className="about-image">
+              <Image
+                src="/images/mami-vintage.jpg"
+                alt="Vintage photograph of Mami Dominica Nkie as a young woman"
+                width={480}
+                height={600}
+                style={{ width: "100%", height: "auto" }}
+              />
+              <div className="about-image-caption">Mami as a young woman</div>
+            </div>
+            <div className="about-text">
+              <h2>Our Story</h2>
+              <p>
+                The Dominica Mental Health Foundation, NFP was established in honor of
+                Mami Dominica Nkie, born on July 3, 1939. Mami came from very humble
+                beginnings and lived a life defined by faith, humility, hard work,
+                generosity, compassion, and devotion to her family and community.
+              </p>
+              <p>
+                For more than fourteen years, Mami has lived with dementia. Her journey,
+                and the experience of caring for her, has revealed both the profound
+                emotional burden of dementia and the urgent need for better awareness,
+                compassion, resources, and support for patients and families affected
+                by mental health conditions in Cameroon and beyond.
+              </p>
+              <blockquote>
+                “Too often, individuals living with dementia are misunderstood,
+                isolated, neglected, or treated without the dignity they deserve.
+                Their caregivers may feel overwhelmed, unsupported, and alone.
+                The Dominica Mental Health Foundation was created to help change
+                that reality.”
+              </blockquote>
+              <p>
+                Through education, advocacy, caregiver support, and the future
+                development of adult day-care and geriatric services, the
+                Foundation will carry forward Mami Dominica Nkie’s legacy of love,
+                faith, service, and compassion.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* MISSION / VISION / VALUES — with the powerful BW portrait */}
+        <section id="mission" className="mission">
+          <div className="mission-grid">
+            <div className="mission-portrait">
+              <Image
+                src="/images/mami-bw-portrait.jpg"
+                alt="Black and white portrait of Mami Dominica Nkie"
+                width={600}
+                height={750}
+                style={{ width: "100%", height: "auto" }}
+              />
+            </div>
+            <div className="mission-text">
+              <h2>Mission, Vision &amp; Values</h2>
+              <div className="mvv">
+                <div className="card">
+                  <h3>Our Mission</h3>
+                  <p>
+                    To improve awareness, understanding, dignity, and care for
+                    individuals living with dementia and other mental health
+                    conditions, while supporting caregivers, families, and older
+                    adults in Cameroon and underserved communities.
+                  </p>
+                </div>
+                <div className="card">
+                  <h3>Our Vision</h3>
+                  <p>
+                    A society in which every person affected by dementia, mental
+                    illness, or aging receives compassionate, respectful, culturally
+                    appropriate care; every caregiver has access to education and
+                    support; and no family faces the journey alone.
+                  </p>
+                </div>
+                <div className="card">
+                  <h3>Our Purpose</h3>
+                  <p>
+                    The Foundation honors Mami Dominica Nkie’s legacy by promoting
+                    compassion for vulnerable people, strengthening families, and
+                    creating practical pathways for better mental health and
+                    geriatric care.
+                  </p>
+                </div>
+              </div>
+              <h3 className="values-heading">Guiding Values</h3>
+              <div className="values-list">
+                {VALUES.map((v) => (
+                  <div className="v" key={v.name}>
+                    <strong>{v.name}</strong>
+                    <p>{v.body}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* CORE OBJECTIVES */}
+        <section id="objectives">
+          <h2>Core Objectives</h2>
+          <p className="lede">
+            Eight concrete commitments that guide our work, our partnerships, and
+            our advocacy. We pursue them in Cameroon and in underserved communities
+            around the world.
+          </p>
+          <ol className="objectives">
+            {OBJECTIVES.map((o, i) => (
+              <li key={i}>
+                <span className="num">{i + 1}</span>
+                <p>{o}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        {/* A GALLERY OF HER LIFE — small tribute section */}
+        <section className="gallery">
+          <h2>Her Life</h2>
+          <p className="lede">
+            A few of the moments her family has shared — across seasons, places,
+            and the years of her journey with dementia.
+          </p>
+          <div className="gallery-grid">
+            <Image src="/images/mami-scarf-portrait.jpg" alt="Mami in a cable-knit white scarf" width={400} height={500} style={{ width: "100%", height: "auto" }} />
+            <Image src="/images/mami-pink-hoodie.jpg" alt="Mami in a pink hoodie, outdoors" width={400} height={500} style={{ width: "100%", height: "auto" }} />
+            <Image src="/images/mami-outdoors.jpg" alt="Mami walking on a residential street" width={400} height={500} style={{ width: "100%", height: "auto" }} />
+            <Image src="/images/mami-yellow-tee.jpg" alt="Mami in a yellow t-shirt at sunset" width={400} height={500} style={{ width: "100%", height: "auto" }} />
+            <Image src="/images/mami-burgundy-sweater.jpg" alt="Mami in a burgundy turtleneck" width={400} height={500} style={{ width: "100%", height: "auto" }} />
+            <Image src="/images/mami-with-son-suit.jpg" alt="Mami with her son, both smiling" width={400} height={500} style={{ width: "100%", height: "auto" }} />
+          </div>
+        </section>
+
+        {/* GET INVOLVED */}
+        <section id="involved">
+          <h2>Get Involved</h2>
+          <p className="lede">
+            Whether you can give, serve, or simply amplify our work, there is a
+            place for you in this mission.
+          </p>
+          <div className="involved">
+            <div className="card">
+              <h3>Donate</h3>
+              <p>
+                Your gift funds caregiver education, day-care development, and
+                outreach to families affected by dementia in Cameroon.
+              </p>
+              <a
+                href="mailto:give@dominicamhf.org?subject=Donation%20inquiry"
+                className="btn primary"
+              >
+                Give today
+              </a>
+            </div>
+            <div className="card">
+              <h3>Volunteer</h3>
+              <p>
+                Skilled professionals, community leaders, and caregivers —
+                your time and expertise move this work forward.
+              </p>
+              <a
+                href="mailto:volunteer@dominicamhf.org?subject=Volunteering"
+                className="btn outline"
+              >
+                Volunteer
+              </a>
+            </div>
+            <div className="card">
+              <h3>Partner</h3>
+              <p>
+                Hospitals, churches, NGOs, and government agencies — let’s
+                build referral pathways and shared care together.
+              </p>
+              <a
+                href="mailto:partner@dominicamhf.org?subject=Partnership%20inquiry"
+                className="btn outline"
+              >
+                Partner with us
+              </a>
+            </div>
+          </div>
+        </section>
+
+        {/* CONTACT */}
+        <section id="contact">
+          <h2>Contact</h2>
+          <p className="lede">
+            Reach out — for questions, media, partnerships, or to share your own
+            story. We read every message.
+          </p>
+          <form
+            className="contact-form"
+            action="mailto:hello@dominicamhf.org"
+            method="post"
+            encType="text/plain"
+          >
+            <label htmlFor="name">Your name</label>
+            <input id="name" name="name" type="text" required />
+
+            <label htmlFor="email">Email</label>
+            <input id="email" name="email" type="email" required />
+
+            <label htmlFor="message">Message</label>
+            <textarea id="message" name="message" required />
+
+            <button type="submit" className="btn primary">
+              Send message
+            </button>
+            <p className="note">
+              This form opens your mail client to{" "}
+              <a href="mailto:hello@dominicamhf.org">hello@dominicamhf.org</a>.
+              We’ll be in touch within a few days.
+            </p>
+          </form>
+        </section>
+      </main>
+
+      <footer className="site-footer">
+        <p>
+          <strong>Dominica Mental Health Foundation, NFP</strong>
+        </p>
+        <p>In Honor of Mami Dominica Nkie · Born July 3, 1939</p>
+        <p>hello@dominicamhf.org</p>
+        <p style={{ marginTop: 16, fontSize: 11, color: "var(--muted)" }}>
+          © {new Date().getFullYear()} Dominica Mental Health Foundation. A registered
+          not-for-profit.
+        </p>
+      </footer>
+    </>
+  );
+}

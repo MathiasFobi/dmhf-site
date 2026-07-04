@@ -1,0 +1,310 @@
+/* Dominica Mental Health Foundation — warm + reverent palette
+   Cream + gold + deep ink, generous whitespace, large type. */
+
+:root {
+  --paper: #fbf7ef;
+  --ink: #1a1a1a;
+  --muted: #5a5a5a;
+  --line: #e6dfd0;
+  --gold: #c9a14a;
+  --gold-deep: #a17a25;
+  --bad: #b00020;
+  --ok: #0a7a3a;
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: ui-serif, Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+}
+a { color: var(--gold-deep); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; height: auto; }
+
+/* Header */
+header.site-header {
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid var(--line);
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(8px);
+}
+header.site-header .brand { display: flex; align-items: center; gap: 8px; }
+header.site-header .crest {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--gold-deep);
+}
+header.site-header .org {
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+  font-size: 15px;
+}
+header.site-header nav { margin-left: auto; display: flex; gap: 16px; font-size: 14px; }
+header.site-header nav a { color: var(--ink); font-weight: 500; }
+header.site-header nav a:hover { color: var(--gold-deep); text-decoration: none; }
+
+main { max-width: 1080px; margin: 0 auto; padding: 0 20px 80px; }
+
+/* HERO — full-bleed image with overlay */
+.hero {
+  position: relative;
+  margin: 0 -20px;
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.hero-image-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.55) 100%);
+  z-index: 1;
+}
+.hero-text {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+  max-width: 720px;
+  padding: 80px 20px;
+}
+.hero .eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+}
+.hero h1 {
+  font-size: 56px;
+  margin: 20px 0 8px;
+  line-height: 1.1;
+  font-weight: 700;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+.hero .honor {
+  font-size: 20px;
+  color: var(--gold);
+  font-style: italic;
+  margin: 0 0 24px;
+  font-weight: 500;
+}
+.hero p.lede {
+  font-size: 19px;
+  color: rgba(255, 255, 255, 0.92);
+  margin: 0 auto 32px;
+  max-width: 600px;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+.cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 15px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+  font-family: inherit;
+  text-align: center;
+}
+.btn.primary {
+  background: var(--gold);
+  color: #1a1a1a;
+  border-color: var(--gold-deep);
+}
+.btn.primary:hover { background: var(--gold-deep); color: #fff; text-decoration: none; }
+.btn.outline { background: transparent; color: var(--ink); }
+.btn.outline:hover { border-color: var(--gold-deep); color: var(--gold-deep); text-decoration: none; }
+.btn.ghost { background: rgba(255, 255, 255, 0.15); color: #fff; border-color: rgba(255, 255, 255, 0.6); }
+.btn.ghost:hover { background: rgba(255, 255, 255, 0.25); color: #fff; text-decoration: none; }
+
+/* Sections */
+section { padding: 80px 0; border-bottom: 1px solid var(--line); }
+section h2 { font-size: 40px; margin: 0 0 16px; }
+section p { color: var(--muted); margin: 0 0 16px; }
+section .lede { font-size: 18px; max-width: 640px; margin-bottom: 32px; }
+section h2 { color: var(--ink); }
+
+/* ABOUT — image + text side-by-side */
+.about-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 40px;
+  align-items: start;
+}
+.about-image {
+  position: sticky;
+  top: 100px;
+}
+.about-image img {
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  filter: sepia(0.08);
+}
+.about-image-caption {
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  font-style: italic;
+  margin-top: 8px;
+}
+.about-text blockquote {
+  font-style: italic;
+  color: var(--ink);
+  border-left: 3px solid var(--gold);
+  padding: 12px 20px;
+  margin: 24px 0;
+  background: rgba(201, 161, 74, 0.06);
+  font-size: 17px;
+}
+.about-text p { color: var(--ink); font-size: 17px; }
+
+/* MISSION — image + cards side-by-side */
+.mission-grid {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 40px;
+  align-items: start;
+}
+.mission-portrait img {
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  filter: contrast(1.05);
+}
+.mvv { display: grid; grid-template-columns: 1fr; gap: 16px; margin-bottom: 32px; }
+.mvv .card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px;
+}
+.mvv .card h3 { margin: 0 0 8px; font-size: 18px; color: var(--gold-deep); }
+.mvv .card p { margin: 0; font-size: 15px; }
+.values-heading { margin-top: 32px; font-size: 22px; color: var(--gold-deep); }
+.values-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 12px; }
+.values-list .v { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; }
+.values-list .v strong { color: var(--gold-deep); display: block; margin-bottom: 4px; font-size: 14px; }
+.values-list .v p { margin: 0; font-size: 13px; }
+
+/* OBJECTIVES */
+.objectives { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.objectives li {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px 20px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.objectives .num {
+  display: inline-block;
+  width: 32px; height: 32px;
+  line-height: 32px;
+  text-align: center;
+  background: var(--gold);
+  color: #fff;
+  font-weight: 700;
+  border-radius: 50%;
+  flex-shrink: 0;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+}
+.objectives li p { margin: 0; color: var(--ink); }
+
+/* GALLERY — small tribute */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+.gallery-grid img {
+  border-radius: 8px;
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.gallery-grid img:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* GET INVOLVED */
+.involved { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.involved .card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+}
+.involved .card h3 { margin: 0 0 8px; color: var(--gold-deep); }
+.involved .card p { margin: 0 0 16px; font-size: 14px; }
+.involved .card .btn { width: 100%; }
+
+/* CONTACT */
+.contact-form { max-width: 480px; margin: 24px 0 0; }
+.contact-form label { display: block; font-size: 13px; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  font-family: inherit;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+.contact-form textarea { min-height: 100px; resize: vertical; }
+.contact-form .note { font-size: 12px; color: var(--muted); margin-top: 8px; }
+
+/* Footer */
+footer.site-footer {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--muted);
+  font-size: 13px;
+  background: #fff;
+  border-top: 1px solid var(--line);
+}
+footer.site-footer p { margin: 4px 0; }
+
+/* Responsive */
+@media (max-width: 800px) {
+  .about-grid, .mission-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-image { position: static; max-width: 360px; margin: 0 auto; }
+  .mission-portrait { max-width: 320px; margin: 0 auto; }
+  .hero { min-height: 60vh; }
+  .hero h1 { font-size: 40px; }
+  .hero p.lede { font-size: 17px; }
+  section { padding: 56px 0; }
+  section h2 { font-size: 32px; }
+  header.site-header { flex-wrap: wrap; padding: 12px 16px; }
+  header.site-header nav { margin-left: 0; width: 100%; justify-content: center; padding-top: 8px; gap: 12px; }
+  main { padding: 0 16px 60px; }
+}
