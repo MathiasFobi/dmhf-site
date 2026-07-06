@@ -237,9 +237,14 @@ export default function HomePage() {
           </p>
           <div className="gallery-grid">
             <Image src="/images/mami-bw-indoor-portrait.jpg" alt="Mami seated indoors in a cream cable-knit sweater, soft afternoon light" width={400} height={500} style={{ width: "100%", height: "auto" }} />
+            <Image src="/images/mami-bw-portrait.jpg" alt="Mami in a black-and-white close-up portrait" width={400} height={500} style={{ width: "100%", height: "auto" }} />
+            <Image src="/images/mami-scarf-portrait.jpg" alt="Mami in a cable-knit white scarf" width={400} height={500} style={{ width: "100%", height: "auto" }} />
             <Image src="/images/mami-pink-hoodie-pool.jpg" alt="Mami in a pink hoodie by a resort pool, orange parasol behind her" width={400} height={500} style={{ width: "100%", height: "auto" }} />
+            <Image src="/images/mami-outdoors.jpg" alt="Mami walking on a residential street" width={400} height={500} style={{ width: "100%", height: "auto" }} />
             <Image src="/images/mami-yellow-tee-pool.jpg" alt="Mami in a yellow t-shirt by a pool, bougainvillea and mountain views" width={400} height={500} style={{ width: "100%", height: "auto" }} />
+            <Image src="/images/mami-burgundy-sweater.jpg" alt="Mami in a burgundy turtleneck" width={400} height={500} style={{ width: "100%", height: "auto" }} />
             <Image src="/images/mami-pink-blouse-portrait.jpg" alt="Mami in a soft pink blouse and headwrap, white shutters behind" width={400} height={500} style={{ width: "100%", height: "auto" }} />
+            <Image src="/images/mama-africa-tanzania.jpg" alt="Mami in a 'Mama Africa Tanzania' t-shirt" width={400} height={500} style={{ width: "100%", height: "auto" }} />
             <Image src="/images/mami-yellow-tee-outdoors.jpg" alt="Mami in a yellow t-shirt, full-length outdoor portrait with palms and mountains" width={400} height={500} style={{ width: "100%", height: "auto" }} />
           </div>
         </section>
