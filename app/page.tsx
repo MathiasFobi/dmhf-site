@@ -35,6 +35,14 @@ export default function HomePage() {
           <Link href="#objectives">Objectives</Link>
           <Link href="#involved">Get Involved</Link>
           <Link href="#contact">Contact</Link>
+          <a
+            href="https://tinyurl.com/Dominica-5k-Run-Walk"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn primary nav-donate"
+          >
+            Donate
+          </a>
         </nav>
       </header>
 
@@ -62,7 +70,14 @@ export default function HomePage() {
               families, and older adults in Cameroon and underserved communities.
             </p>
             <div className="cta-row">
-              <Link href="#involved" className="btn primary">Get Involved</Link>
+              <a
+                href="https://tinyurl.com/Dominica-5k-Run-Walk"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn primary"
+              >
+                Donate to the 5K Run/Walk
+              </a>
               <Link href="#about" className="btn ghost">Our Story</Link>
             </div>
           </div>
@@ -221,11 +236,11 @@ export default function HomePage() {
             and the years of her journey with dementia.
           </p>
           <div className="gallery-grid">
-            <Image src="/images/mama-africa-tanzania.jpg" alt="Mami in a 'Mama Africa Tanzania' t-shirt" width={400} height={500} style={{ width: "100%", height: "auto" }} />
-            <Image src="/images/mami-scarf-portrait.jpg" alt="Mami in a cable-knit white scarf" width={400} height={500} style={{ width: "100%", height: "auto" }} />
-            <Image src="/images/mami-outdoors.jpg" alt="Mami walking on a residential street" width={400} height={500} style={{ width: "100%", height: "auto" }} />
-            <Image src="/images/mami-burgundy-sweater.jpg" alt="Mami in a burgundy turtleneck" width={400} height={500} style={{ width: "100%", height: "auto" }} />
-            <Image src="/images/mami-with-son-suit.jpg" alt="Mami with her son, both smiling" width={400} height={500} style={{ width: "100%", height: "auto" }} />
+            <Image src="/images/mami-bw-indoor-portrait.jpg" alt="Mami seated indoors in a cream cable-knit sweater, soft afternoon light" width={400} height={500} style={{ width: "100%", height: "auto" }} />
+            <Image src="/images/mami-pink-hoodie-pool.jpg" alt="Mami in a pink hoodie by a resort pool, orange parasol behind her" width={400} height={500} style={{ width: "100%", height: "auto" }} />
+            <Image src="/images/mami-yellow-tee-pool.jpg" alt="Mami in a yellow t-shirt by a pool, bougainvillea and mountain views" width={400} height={500} style={{ width: "100%", height: "auto" }} />
+            <Image src="/images/mami-pink-blouse-portrait.jpg" alt="Mami in a soft pink blouse and headwrap, white shutters behind" width={400} height={500} style={{ width: "100%", height: "auto" }} />
+            <Image src="/images/mami-yellow-tee-outdoors.jpg" alt="Mami in a yellow t-shirt, full-length outdoor portrait with palms and mountains" width={400} height={500} style={{ width: "100%", height: "auto" }} />
           </div>
         </section>
 
@@ -241,13 +256,16 @@ export default function HomePage() {
               <h3>Donate</h3>
               <p>
                 Your gift funds caregiver education, day-care development, and
-                outreach to families affected by dementia in Cameroon.
+                outreach to families affected by dementia in Cameroon. Give
+                through our official 5K Run/Walk fundraising page.
               </p>
               <a
-                href="mailto:give@dominicamhf.org?subject=Donation%20inquiry"
+                href="https://tinyurl.com/Dominica-5k-Run-Walk"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn primary"
               >
-                Give today
+                Give to the 5K Run/Walk
               </a>
             </div>
             <div className="card">
