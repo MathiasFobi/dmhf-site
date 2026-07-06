@@ -33,6 +33,7 @@ export default function HomePage() {
           <Link href="#about">About</Link>
           <Link href="#mission">Mission</Link>
           <Link href="#objectives">Objectives</Link>
+          <Link href="#priority-project">Priority Project</Link>
           <Link href="#involved">Get Involved</Link>
           <Link href="#contact">Contact</Link>
           <a
@@ -226,6 +227,96 @@ export default function HomePage() {
               </li>
             ))}
           </ol>
+        </section>
+
+        {/* PRIORITY PROJECT — Adult Day Care in Cameroon (early-stage) */}
+        <section id="priority-project" className="priority-project">
+          <div className="pp-eyebrow">Priority Project · Early-stage roadmap</div>
+          <h2>Build an Adult Day Care in Cameroon.</h2>
+          <p className="lede">
+            Of every commitment the Foundation makes, this is the one that
+            changes daily life for families the soonest. A safe daytime
+            home for older adults living with dementia and other mental
+            health needs — and a few hours of rest for the family members
+            who care for them around the clock.
+          </p>
+
+          <div className="pp-grid">
+            <div className="pp-card pp-vision">
+              <h3>The vision</h3>
+              <p>
+                A welcoming day program in Cameroon where older adults
+                receive compassionate supervision, social connection,
+                nutritious meals, and meaningful activity — and where
+                caregivers get the respite and support they need to keep
+                caring at home.
+              </p>
+            </div>
+
+            <div className="pp-card pp-status">
+              <h3>Where we are</h3>
+              <p>
+                We are at the beginning of the roadmap — assembling a
+                founding team, identifying partner communities, and
+                mapping the operating model that will let this program
+                serve families well and endure.
+              </p>
+            </div>
+          </div>
+
+          <h3 className="pp-roadmap-heading">The road ahead</h3>
+          <ol className="pp-roadmap">
+            <li>
+              <span className="num">1</span>
+              <div>
+                <strong>Secure an initial operating site</strong>
+                <p>Identify a partner facility or buildable location in Cameroon that can host the program.</p>
+              </div>
+            </li>
+            <li>
+              <span className="num">2</span>
+              <div>
+                <strong>Recruit local staff</strong>
+                <p>Hire a care coordinator and trained health aides from the community we will serve.</p>
+              </div>
+            </li>
+            <li>
+              <span className="num">3</span>
+              <div>
+                <strong>Develop the program</strong>
+                <p>Design daily routines, activities, nutrition, and family check-in workflows grounded in dignity.</p>
+              </div>
+            </li>
+            <li>
+              <span className="num">4</span>
+              <div>
+                <strong>Open the doors</strong>
+                <p>Begin a pilot intake with the first families and learn alongside them.</p>
+              </div>
+            </li>
+            <li>
+              <span className="num">5</span>
+              <div>
+                <strong>Document, learn, expand</strong>
+                <p>Capture what works (and what does not), then grow capacity to serve more families.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div className="pp-cta-row">
+            <p>
+              <strong>Every gift to the Foundation moves this project forward.</strong>{" "}
+              The 5K Run/Walk is our first major fundraising push to seed the day care.
+            </p>
+            <a
+              href="https://tinyurl.com/Dominica-5k-Run-Walk"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn primary"
+            >
+              Support the Day Care
+            </a>
+          </div>
         </section>
 
         {/* A GALLERY OF HER LIFE — small tribute section */}
